@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pro Portfolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+:root{
+  --bg1:#050816;
+  --bg2:#081b33;
+  --bg3:#0a2a3a;
+  --accent:#00f5ff;
+  --text:#ffffff;
+}
+html {
+  scroll-behavior: smooth;
+}
+body{
+  background: linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));
+  color:var(--text);
+  font-family: 'Segoe UI', sans-serif;
+}
+nav{
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+}
+.hero{
+  padding:100px 20px;
+  text-align:center;
+}
+.hero h1 span{
+  color:var(--accent);
+
+}
+
+#about h2,
+#projects h2 {
+  color: var(--accent);
+}
+.section{
+  padding:60px 20px;
+}
+
+.card-custom{
+  background: rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:15px;
+  padding:20px;
+}
+.project-card-pro{
+  background: rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:20px;
+  padding:20px;
+  text-align:center;
+  transition:0.3s ease;
+  height:100%;
+}
+
+.project-card-pro img{
+  width:100%;
+  border-radius:12px;
+  margin-bottom:10px;
+}
+
+.project-card-pro h5{
+  margin-top:10px;
+  color:var(--accent);
+}
+
+.project-card-pro p{
+  font-size:14px;
+  opacity:0.8;
+}
+
+.project-card-pro:hover{
+  transform: translateY(-8px);
+  box-shadow:0 10px 25px rgba(0,245,255,0.2);
+}
+/* Education Timeline Styles */
+.timeline::before{
+  content:'';
+  position:absolute;
+  left:4px;
+  top:0;
+  bottom:0;
+  width:2px;
+  background:rgba(0,245,255,0.4);
+  box-shadow:0 0 10px var(--accent);
+}
+
+#education .timeline h5{
+  font-size:18px;
+}
+
+#education .timeline p{
+  font-size:14px;
+}
+
+#education .timeline div{
+  transition:0.3s ease;
+}
+
+#education .timeline div:hover{
+  transform:translateX(5px);
+}
+
+
+/* EXPERIENCE & LEARNING PRO CSS */
+.section h2 i.fa-briefcase{
+  color: var(--accent);
+}
+
+/* left experience & right learning cards hover polish */
+.section .card-custom div[style*="border-radius:18px"]{
+  transition: 0.3s ease;
+}
+
+.section .card-custom div[style*="border-radius:18px"]:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,245,255,0.15);
+}
+
+/* list styling upgrade */
+.section ul{
+  padding-left: 18px;
+}
+
+.section ul li{
+  margin-bottom: 6px;
+  transition: 0.2s;
+}
+
+.section ul li:hover{
+  color: var(--accent);
+}
+
+/* roadmap boxes hover effect */
+.section .card-custom div[style*="background:rgba(255,255,255,0.03)"]{
+  transition: 0.3s ease;
+}
+
+.section .card-custom div[style*="background:rgba(255,255,255,0.03)"]:hover{
+  transform: scale(1.02);
+  border: 1px solid rgba(0,245,255,0.25);
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#"><i class="fa-solid fa-code"></i> MARIUM SHAIKH</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+         <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO / HOME -->
+<section class="hero" id="home">
+  <h1>Hi, I'm <span>MARIUM SHAIKH</span></h1>
+  <p>Frontend Developer | Backend Learner</p>
+  <p>I specialize in creating responsive, interactive and user-friendly websites using modern frontend technologies.</p>
+  <p>Currently learning backend development to become a skilled full stack developer.</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+
+    <div class="card-custom" style="border-radius:25px; padding:35px;">
+
+      <h2 style="color:var(--accent); text-align:center; margin-bottom:30px;">
+        About Me
+      </h2>
+
+      <!-- CENTER ALIGN ROW -->
+      <div class="row justify-content-center g-4">
+
+        <!-- BOX 1 (TEXT) -->
+        <div class="col-md-5">
+          <div style="padding:25px; border-radius:18px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.2); height:100%;">
+
+            <h5 style="color:var(--accent);">About Me</h5>
+
+            <p>I am a passionate Frontend Developer focused on building clean, responsive and user-friendly web interfaces.</p>
+
+            <p>I enjoy turning creative ideas into real, interactive digital experiences.</p>
+
+          </div>
+        </div>
+
+        <!-- BOX 2 (INFO) -->
+        <div class="col-md-5">
+          <div style="padding:25px; border-radius:18px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.2); height:100%;">
+
+            <h5 style="color:var(--accent);">What I Do</h5>
+
+            <ul style="padding-left:18px; line-height:1.8;">
+              <li>Frontend Development</li>
+              <li>Responsive Web Design</li>
+              <li>Learning Backend</li>
+            </ul>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container card-custom" style="border-radius:25px; padding:35px;">
+    <h2 style="margin-bottom:25px; color:var(--accent);">Skills & Expertise</h2>
+
+    <div class="row g-4">
+
+      <!-- FRONTEND -->
+      <div class="col-md-6">
+        <div style="padding:25px; border-radius:20px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.25); height:100%; transition:0.3s;">
+          <h5 style="color:var(--accent); margin-bottom:15px;"><i class="fa-solid fa-code"></i> Frontend Development</h5>
+          <p style="opacity:0.8; font-size:14px;">Building interactive and responsive UI experiences</p>
+
+          <span class="badge badge-skill"><i class="fa-brands fa-html5"></i> HTML</span>
+          <span class="badge badge-skill"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+          <span class="badge badge-skill"><i class="fa-brands fa-js"></i> JavaScript</span>
+          <span class="badge badge-skill">Bootstrap</span>
+          <span class="badge badge-skill">jQuery</span>
+          <span class="badge badge-skill">TypeScript</span>
+          <span class="badge badge-skill">Material UI</span>
+        </div>
+      </div>
+
+      <!-- BACKEND -->
+      <div class="col-md-6">
+        <div style="padding:25px; border-radius:20px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12); height:100%; transition:0.3s;">
+          <h5 style="color:var(--accent);margin-bottom:15px;"><i class="fa-solid fa-server"></i> Backend Development</h5>
+          <p style="opacity:0.8; font-size:14px;">Server-side logic and scalable applications</p>
+
+          <span class="badge badge-skill">PHP</span>
+          <span class="badge badge-skill">C#</span>
+          <span class="badge badge-skill">ASP.NET Core MVC</span>
+          <span class="badge badge-skill">Node.js (Learning)</span>
+        </div>
+      </div>
+
+      <!-- DATABASE -->
+      <div class="col-md-6">
+        <div style="padding:25px; border-radius:20px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12); height:100%;">
+          <h5 style="color:var(--accent);margin-bottom:15px;"><i class="fa-solid fa-database"></i> Database & Data Handling</h5>
+          <p style="opacity:0.8; font-size:14px;">Managing structured and dynamic data systems</p>
+
+          <span class="badge badge-skill">MySQL</span>
+          <span class="badge badge-skill">SQL Server</span>
+          <span class="badge badge-skill">XML</span>
+          <span class="badge badge-skill">JSON</span>
+        </div>
+      </div>
+
+      <!-- TOOLS -->
+      <div class="col-md-6">
+        <div style="padding:25px; border-radius:20px; background:linear-gradient(135deg, rgba(0,245,255,0.08), rgba(255,255,255,0.04)); border:1px solid rgba(0,245,255,0.2); height:100%;">
+          <h5 style="color:var(--accent); margin-bottom:15px;"><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Concepts</h5>
+          <p style="opacity:0.8; font-size:14px;">Development workflow and professional concepts</p>
+
+          <span class="badge badge-skill">Git / Version Control</span>
+          <span class="badge badge-skill">SEO Optimization</span>
+          <span class="badge badge-skill">CMS Development</span>
+          <span class="badge badge-skill">Office Automation</span>
+          
+        </div>
+      </div>
+
+      <!-- PROJECTS -->
+      <div class="col-12">
+        <div style="padding:25px; border-radius:20px; background:rgba(0,0,0,0.25); border:1px solid rgba(255,255,255,0.1);">
+          <h5 style="color:var(--accent); margin-bottom:15px;"><i class="fa-solid fa-diagram-project"></i> Projects Experience</h5>
+
+          <span class="badge badge-skill">Responsive Website Development</span>
+          <span class="badge badge-skill">PHP Web Applications</span>
+          <span class="badge badge-skill">.NET Web Applications</span>
+          <span class="badge badge-skill">eProject Implementations</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- fRONTEND BACKEND PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+
+    <!-- FRONTEND -->
+    <h2 class="text-center mb-3" style="color:var(--accent);">Frontend Projects</h2>
+    <p class="text-center mb-4" style="opacity:0.8;">
+      Responsive and interactive UI projects built using modern frontend technologies.
+    </p>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="project-card-pro">
+        <img src="./ai-face.png" width="200"  alt="ai-face analyzer">
+          <h5>AI Face Analyzer</h5>
+          <p>AI face analyzer websites use computer vision to evaluate facial features, shape, symmetry, and skin, offering insights for styling, skincare, or aesthetic scoring.</p>
+          <a href=" https://mariumshaikh.github.io/AI-Face-Analyzer/" target="_blank" class="btn btn-info">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="project-card-pro">
+          <img src="./ai-trends.png" width="200" alt="ai-trends">
+          <h5>AI Trends</h5>
+          <p>This is a front-end project focused on showcasing current trends in artificial intelligence. The website highlights topics such as machine learning, automation, and emerging AI tools.</p>
+        <a href="https://mariumshaikh.github.io/AI-Trends/" target="_blank" class="btn btn-info">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="project-card-pro">
+              <img src="./nutri care.png" width="200" alt="nutrition clinic">
+          <h5>Nutri Care</h5>
+          <p>This project is a responsive website designed for a nutrition clinic. The goal was to create a clean and user-friendly interface that allows users to explore services, learn about healthy eating, and book consultations easily.</p>
+          <a href="https://mariumshaikh.github.io/Nutri-Care/" target="_blank" class="btn btn-info">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-4">
+        <div class="project-card-pro">
+             <img src="./expresso.png" width="200"  alt="expresso coffee">
+          <h5>Expresso Elite</h5>
+          <p>The layout is clean and easy to navigate, allowing customers to explore different coffee options and learn more about the brand.</p>
+          <a href="https://mariumshaikh.github.io/Espresso-Elite-/" target="_blank" class="btn btn-info">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-md-4">
+        <div class="project-card-pro">
+          <img src="./cakes.png" width="200"  alt="cakes shop">  
+          <h5>Royal Crave</h5>
+        <p>This project is a website designed for a cake shop. It showcases a variety of cakes, desserts, and custom orders in a visually appealing way.</p>
+        <a href="https://mariumshaikh.github.io/Royal-Crave/" target="_blank" class="btn btn-info">GitHub</a>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-md-4">
+        <div class="project-card-pro">
+             <img src="./elite.png" width="200"  alt="home interior">
+          <h5>Elite Dwelling</h5>
+          <p>This is a simple and responsive Home Interior website project. It showcases different interior design ideas like living rooms, bedrooms, and kitchens. The design is clean and user-friendly, built using HTML, CSS, and JavaScript.</p>
+          <a href=" https://mariumshaikh.github.io/Elite-Dwelling/" target="_blank" class="btn btn-info">GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- BACKEND -->
+    <h2 class="text-center mt-5 mb-3" style="color:var(--accent);">Backend Projects</h2>
+    <p class="text-center mb-4" style="opacity:0.8;">
+      Backend systems and APIs built using server-side technologies.
+    </p>
+
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="project-card-pro">
+       <img src="./lab auto.png" width="200" alt="lab automation">
+          <h5>Lab Automation</h5>
+        <p>A PHP-based backend system for automating lab operations, including data and dashboard.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="project-card-pro">
+    <img src="./recharge.png" width="200" alt="online recharge">
+          <h5>Recharge Hub</h5>
+          <p>This project is an online mobile recharge system developed using .NET. It allows users to perform mobile balance recharges quickly and securely.</p>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section id="education" class="section">
+  <div class="container">
+
+    <div class="card-custom" style="border-radius:25px; padding:35px; background:rgba(255,255,255,0.06); backdrop-filter: blur(12px); border:1px solid rgba(255,255,255,0.1); box-shadow:0 15px 40px rgba(0,0,0,0.5);">
+
+      <h2 style="color:var(--accent); margin-bottom:25px;">
+        <i class="fa-solid fa-graduation-cap"></i> Education
+      </h2>
+
+      <div class="row g-4">
+
+        <!-- Box 1 -->
+        <div class="col-md-6">
+          <div style="padding:20px; border-radius:18px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.2); height:100%;">
+            <h5 style="color:var(--accent);">
+              2024 - Present | Software Engineering (Aptech Learning NN II)
+            </h5>
+            <p style="opacity:0.85;">
+              Currently enrolled in a 3-year Software Engineering course...
+            </p>
+          </div>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="col-md-6">
+          <div style="padding:20px; border-radius:18px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.2); height:100%;">
+            <h5 style="color:var(--accent);">
+              2014 - Bachelor of Arts (Graduation)
+            </h5>
+            <p style="opacity:0.85;">
+              Completed graduation with Bachelor of Arts degree.
+            </p>
+          </div>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="col-md-6">
+          <div style="padding:20px; border-radius:18px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.2); height:100%;">
+            <h5 style="color:var(--accent);">
+              2012 - Intermediate (Home Economics)
+            </h5>
+            <p style="opacity:0.85;">
+              Completed intermediate studies in Home Economics.
+            </p>
+          </div>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="col-md-6">
+          <div style="padding:20px; border-radius:18px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.2); height:100%;">
+            <h5 style="color:var(--accent);">
+              2010 - Matriculation (Science)
+            </h5>
+            <p style="opacity:0.85;">
+              Completed secondary education with Science background.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+ <section class="section" id="experience">
+  <div class="container">
+
+    <div class="card-custom text-center" style="border-radius:25px; padding:35px;">
+
+      <h2 style="color:var(--accent); margin-bottom:25px;">
+        <i class="fa-solid fa-briefcase"></i> Experience & Learning
+      </h2>
+
+      <div class="row justify-content-center g-4">
+
+        <!-- EXPERIENCE -->
+        <div class="col-12">
+            <section class="section" id="experience">
+          <div style="padding:22px; border-radius:18px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.25); height:100%; text-align:left;">
+            <h5 style="color:var(--accent); margin-bottom:10px;">💼 Practical Experience</h5>
+            <p style="opacity:0.8; font-size:14px;">Hands-on development work and project building</p>
+
+            <ul style="margin-top:10px; line-height:1.8;">
+              <li>Built responsive websites using HTML, CSS, JavaScript & Bootstrap</li>
+              <li>Designed modern UI layouts and reusable components</li>
+              <li>Improved website responsiveness and performance</li>
+              <li>Worked on structured real-world frontend projects</li>
+            </ul>
+          </div>
+        </div>
+
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section">
+  <div class="container">
+
+    <div class="card-custom" style="border-radius:25px; padding:35px;">
+
+      <h2 style="color:var(--accent); margin-bottom:20px;">
+        <i class="fa-solid fa-envelope"></i> Contact Me
+      </h2>
+
+      <p style="opacity:0.8; margin-bottom:30px;">
+        Feel free to reach out for frontend projects. I usually respond within 24 hours.
+      </p>
+      <div class="row g-4">
+
+        <!-- CONTACT INFO -->
+    <div class="col-12 text-center">
+        <div style="padding:20px; border-radius:18px; background:rgba(0,245,255,0.06); border:1px solid rgba(0,245,255,0.2); width:100%; margin:auto;">
+
+            <h5 style="color:var(--accent); margin-bottom:15px;">📍 Contact Information</h5>
+
+            <p><i class="fa-solid fa-user"></i> <b>Name:</b> Marium Shaikh</p>
+
+            <p>
+              <i class="fa-solid fa-envelope"></i> 
+              <b>Email:</b> 
+              <a href="mailto:mariumshaikh@gmail.com" style="color:var(--accent); text-decoration:none;">
+                mariumshaikh804@gmail.com
+              </a>
+            </p>
+
+            <p>
+              <i class="fa-solid fa-phone"></i> 
+              <b>Phone:</b> 
+              <a href="tel:+923001234567" style="color:var(--accent); text-decoration:none;">
+                +92 3412425266
+              </a>
+            </p>
+
+            <p><i class="fa-solid fa-location-dot"></i> <b>Location:</b> North Nazimabad Karachi, Pakistan</p>
+
+            <p><i class="fa-solid fa-briefcase"></i> <b>Status:</b> Available for Freelance / Internship</p>
+
+          </div>
+        </div>
+      <!-- SOCIAL LINKS -->
+      <div class="text-center mt-4">
+
+        <a href="https://github.com/MariumShaikh" target="_blank" style="color:white; margin:10px; font-size:22px;">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/feed/" target="_blank" style="color:white; margin:10px; font-size:22px;">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="https://www.instagram.com/" target="_blank" style="color:white; margin:10px; font-size:22px;">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/mariumshaikh.shaikh.75/directory_personal_details" target="_blank" style="color:white; margin:10px; font-size:22px;">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="
+  background: #050816;
+  border-top: 1px solid rgba(0,245,255,0.15);
+  padding: 40px 20px;
+  margin-top: 60px;
+">
+
+  <div class="container text-center">
+
+    <!-- NAME -->
+    <h4 style="color:var(--accent); margin-bottom:10px;">
+      Marium Shaikh
+    </h4>
+
+    <!-- SHORT LINE -->
+    <p style="opacity:0.6; font-size:14px; margin-bottom:20px;">
+      Frontend Developer | Backend Learner
+    </p>
+
+    <!-- QUICK LINKS -->
+    <div style="margin-bottom:20px;">
+      <a href="#home" style="color:white; margin:0 10px; text-decoration:none; opacity:0.7;">Home</a>
+      <a href="#about" style="color:white; margin:0 10px; text-decoration:none; opacity:0.7;">About</a>
+      <a href="#skills" style="color:white; margin:0 10px; text-decoration:none; opacity:0.7;">Skills</a>
+      <a href="#projects" style="color:white; margin:0 10px; text-decoration:none; opacity:0.7;">Projects</a>
+      <a href="#contact" style="color:white; margin:0 10px; text-decoration:none; opacity:0.7;">Contact</a>
+    </div>
+
+    <!-- CONTACT INFO -->
+    <p style="opacity:0.6; font-size:13px; margin:0;">
+      📧 mariumshaikh804@gmail.com | 📞 +92 3412425266 | 📍 North Nazimabad, Karachi
+    </p>
+
+    <!-- COPYRIGHT -->
+    <p style="opacity:0.4; font-size:12px; margin-top:15px;">
+      © 2026 All Rights Reserved
+    </p>
+
+  </div>
+
+</footer>
+
+<script>
+  const navLinks = document.querySelectorAll('.nav-link');
+  const navbarCollapse = document.getElementById('nav');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+        toggle: false
+      });
+      bsCollapse.hide();
+    });
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
